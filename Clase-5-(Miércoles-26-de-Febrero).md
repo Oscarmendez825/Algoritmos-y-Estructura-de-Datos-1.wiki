@@ -74,3 +74,9 @@ Cuantificar la relación entre clases
 También se dejó una tarea moral que es buscar la diferencia entre composición y agregación.
 SDLC (software Development Life Cycle)
 
+***
+
+**Diferencia entre composición y agregación:**
+Ambos son muestra del uso de relaciones estructurales; por una parte la agregación es un tipo de asociación que indica que una clase es parte de otra, los componentes son compartidos por varios compuestos. La destrucción del compuesto no conlleva la destrucción de los componentes; por otra parte la composición es una forma fuerte donde la vida de la clase definida debe coincidir con la vida de la clase contenedor. Los componentes constituyen una parte del objeto compuesto. De esta forma, los componentes no pueden ser compartidos por varios objetos compuestos. La supresión del objeto compuesto conlleva la supresión de los componentes.
+
+La representación de la agregación es con un rombo transparente, mientras que la de la composición es con un rombo negro; la cardinalidad en la agregación puede ser cualquiera, mientras que en la composición es 0...1 o 1; en la agregación no se destruyen los componentes al destruir el compuesto, mientras que en la composición si; en la agregación las asociaciones comparten los componentes, mientras que en la composición no.
