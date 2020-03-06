@@ -1,0 +1,36 @@
+El día de hoy se inició con el segundo quiz, también se asignó la IITE
+
+**SINGLETON:**
+No se pueda crear más de una instancia por clase.
+Es el unico metodo para crear instancias.
+Aplica cuando solo se quiera crear una sola instancia para la clase
+
+**ABSTRACT FACTORY**
+Proveer una interfaz para crear familias o relacionar los métodos sin importar el proceso.
+Una única instancia "ConcreteFactory" que es el que se encarga de como crear la "ruta" del proceso para que así el resultado sea lo que queremos.
+Cuando aplica un abstract Factory?
+Cuando quiero generar productos independientemente de como fueron creados
+Cuando se quieren configurar diversas familias o productos 
+
+**STRUCTURAL PATTERNS**
+Describir las formas en que la constitución de los objetos para obtener nuevas funcionalidades. 
+Cambia la composición al tiempo de correr
+
+**FACADE **
+Proveer una interfaz unificada para unirlos en un subsistema.
+El se encarga de solucionar los problemas por si solo
+Cuando quiero brindar una interfaz sencilla para que el usuario reciba solo el resultado.
+Simplificar un proceso para el usuario.
+Desacoplar (disminuir el nivel de dependencia entre los subsistemas y clientes)
+Consecuencias:
+Bajo acoplamiento entre los clientes y los subsistemas.
+
+ADAPTER
+Hacer que dos clases puedan trabajar en conjunto cuando aún antes no podían hacerlo.
+Aplica cuando se quiera usar una interfaz de una clase pero esa interfaz no es compatible con lo que yo necesito.
+
+PATRONES DE COMPORTAMIENTO
+Describir como debe realizarse la comunicación entre clases y objetos para realizar nuevas funcionalidades.
+
+OBSERVER
+Dependencia de 1 a muchos donde si ese 1 cambia de estado entonces debe ser notificado a los otros muchos.
