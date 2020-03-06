@@ -25,14 +25,14 @@ Desacoplar (disminuir el nivel de dependencia entre los subsistemas y clientes)
 Consecuencias:
 Bajo acoplamiento entre los clientes y los subsistemas.
 
-ADAPTER
+**ADAPTER**
 Hacer que dos clases puedan trabajar en conjunto cuando aún antes no podían hacerlo.
 Aplica cuando se quiera usar una interfaz de una clase pero esa interfaz no es compatible con lo que yo necesito.
 
-PATRONES DE COMPORTAMIENTO
+**PATRONES DE COMPORTAMIENTO**
 Describir como debe realizarse la comunicación entre clases y objetos para realizar nuevas funcionalidades.
 
-OBSERVER
+**OBSERVER**
 Dependencia de 1 a muchos donde si ese 1 cambia de estado entonces debe ser notificado a los otros muchos.
 Aplica cuando un objeto requiere cambiar y no sabe cuantos otros hay para notificárselo
 
@@ -40,4 +40,4 @@ Consecuencias:
 Desacopla el subject del observer
 A veces es un poco complicado que el observador sepa que fue lo que cambió
 
-TAREA: INVESTIGAR QUÉ ES UN PATRÓN DE ARQUITECTURA
+**TAREA: INVESTIGAR QUÉ ES UN PATRÓN DE ARQUITECTURA(MVC)**
