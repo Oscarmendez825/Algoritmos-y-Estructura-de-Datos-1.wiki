@@ -16,7 +16,7 @@ Cuando se quieren configurar diversas familias o productos
 Describir las formas en que la constitución de los objetos para obtener nuevas funcionalidades. 
 Cambia la composición al tiempo de correr
 
-**FACADE **
+**FACADE:**
 Proveer una interfaz unificada para unirlos en un subsistema.
 El se encarga de solucionar los problemas por si solo
 Cuando quiero brindar una interfaz sencilla para que el usuario reciba solo el resultado.
@@ -34,3 +34,10 @@ Describir como debe realizarse la comunicación entre clases y objetos para real
 
 OBSERVER
 Dependencia de 1 a muchos donde si ese 1 cambia de estado entonces debe ser notificado a los otros muchos.
+Aplica cuando un objeto requiere cambiar y no sabe cuantos otros hay para notificárselo
+
+Consecuencias: 
+Desacopla el subject del observer
+A veces es un poco complicado que el observador sepa que fue lo que cambió
+
+TAREA: INVESTIGAR QUÉ ES UN PATRÓN DE ARQUITECTURA
