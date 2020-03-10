@@ -1,0 +1,2 @@
+En esta clase el tutor continuó con la explicación de algunas cosas de git asi como también dió una pequeña introducción a sockets, su funcionamiento, cómo funciona la interacción cliente-servidor, como se leían los sockets de entrada y salida de datos, además también explicó qué son los Threads, en qué consisten y también un poco en la estructura y programación de un Thread.
+Todo esto se hizo con el fin de que nos sirviera de ayuda para la tarea extraclase #1
