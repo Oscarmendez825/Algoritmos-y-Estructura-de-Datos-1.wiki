@@ -41,3 +41,6 @@ Desacopla el subject del observer
 A veces es un poco complicado que el observador sepa que fue lo que cambió
 
 **TAREA: INVESTIGAR QUÉ ES UN PATRÓN DE ARQUITECTURA(MVC)**
+Un patrón de arquitectura proporciona un conjunto de subsistemas predefinidos,especifica sus responsabilidades e incluye reglas y directrices para interactuar entre ellos.
+
+El modelo MCV(model-controller-view) es un estilo de arquitectura de software que separa los datos de una aplicación, la interfaz del usuario y la lógica de control en tres componentes distintos. El modelo es una representación de los datos que maneja el sistema. La interfaz es el intermedio por el cual interactua el usuario y el controlador es el intermediario entre el modelo y la interfaz.
