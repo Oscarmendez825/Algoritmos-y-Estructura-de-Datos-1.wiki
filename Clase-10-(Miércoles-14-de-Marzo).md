@@ -1,0 +1,1 @@
+La clase empezó con indicaciones respecto a la situación del curso
