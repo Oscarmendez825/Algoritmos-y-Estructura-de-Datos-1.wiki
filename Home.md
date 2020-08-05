@@ -1,1 +1,11 @@
-Welcome to the Algoritmos-y-Estructura-de-Datos-1 wiki!
+# INSTITUTO TECNOLÓGICO DE COSTA RICA
+## ÁREA ACADÉMICA ING. COMPUTADORES
+### ALGORITMOS Y ESTRUCTURAS DE DATOS 1
+### I SEMESTRE 2020
+### BÍTACORA 
+
+
+**Estudiante: **Oscar Méndez Granados
+
+**Profesor:** Luis Diego Noguera
+
