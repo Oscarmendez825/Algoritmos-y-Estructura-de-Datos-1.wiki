@@ -5,7 +5,7 @@
 ### BÍTACORA 
 
 
-**Estudiante: **Oscar Méndez Granados
+**Estudiante: ** Oscar Méndez Granados
 
 **Profesor:** Luis Diego Noguera
 
