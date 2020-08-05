@@ -1,0 +1,1 @@
+Clase asíncrona, se trabajaron ejercicios de listas en parejas.
