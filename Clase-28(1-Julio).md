@@ -8,10 +8,10 @@ Tiene 3 casos: Cuando la llave está en un nodo hoja, cuando la llave no está e
 
 Solo almacena datos en nodos hoja
 
-B*:
+### B*:
 
 Cada nodo menos la raíz tienen cierta cantidad de hijos
 
 
-Se hizo la actividad 3
+**Se hizo la actividad 3**
 
